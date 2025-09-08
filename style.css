@@ -1,0 +1,118 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e3f2fd; /* Light blue background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    user-select: none;
+}
+
+.quiz-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.role-box {
+    width: 200px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    background-color: #bbdefb;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin: 0 10px;
+}
+
+#role-right-box {
+    background-color: #c8e6c9;
+}
+
+.role-label {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+    color: #0d47a1;
+}
+
+#role-right-box .role-label {
+    color: #1b5e20;
+}
+
+.quiz-container {
+    width: 350px;
+    height: 500px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+h1 {
+    color: #0d47a1;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+#quiz-feedback {
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-align: center;
+    /* Adjusted to be at the very top */
+    position: absolute;
+    top: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+.card-stack {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.card {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+    cursor: grab;
+    transition: transform 0.5s ease-out, opacity 0.5s ease-out;
+    text-align: center;
+    user-select: none;
+}
+
+.card:not(.active) {
+    display: none;
+    pointer-events: none;
+}
+
+.question-text {
+    font-size: 1.2rem;
+    color: #444;
+}
